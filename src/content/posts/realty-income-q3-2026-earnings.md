@@ -96,6 +96,8 @@ On top of that, its **joint venture with KKR** is operating in Europe, with prop
   <figcaption>Realty Income keeps 51% of both joint ventures, bringing in partner capital without issuing new shares. Source: Realty Income Q3 2026 investor presentation.</figcaption>
 </figure>
 
+Wondering how Realty Income compares with dividend ETFs? I ran a 5-year, $10,000 simulation of [SCHD vs JEPI vs Realty Income](/posts/schd-vs-jepi-vs-realty-income/), including how each held up in the 2020 crash.
+
 ## Key takeaways
 
 - **Price & yield:** ~$58.82 per share, 5.52% dividend yield.
