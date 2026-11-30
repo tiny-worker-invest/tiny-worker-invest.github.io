@@ -31,11 +31,11 @@ X-energy (XE), one of the leading US small modular reactor (SMR) stocks, grew **
 
 | | Q1 2026 | Q2 2026 | Change vs. Q2 2025 |
 |---|---|---|---|
-| Total revenues & grant income | $43.0M | $54.6M | **+154%** |
-| Services revenue | – | $50.1M | – |
-| Grant income | – | $4.5M | – |
+| Total revenues & grant income | $43.4M | $54.6M | **+154%** |
+| Services revenue | $39.9M | $50.1M | – |
+| Grant income | $3.5M | $4.5M | – |
 
-Last year's Q2 brought in about **$22 million**. This year it was about **$55 million**. And even compared with the **$43 million** from the previous quarter (Q1 2026), revenue is still clearly climbing.
+Last year's Q2 brought in about **$22 million**. This year it was about **$55 million**. And even compared with the **$43.4 million** from the previous quarter (Q1 2026), revenue is still clearly climbing.
 
 <figure>
   <img src="/images/posts/x-energy-xe-q2-2026-earnings/x-energy-2q26-financial-results.webp" alt="X-energy 2Q 2026 financial results table: total revenues and grant income $55 million vs $22 million in 2Q 2025 (+154%), total operating expenses $165 million vs $64 million, net cash used in operating activities $97 million" width="437" height="520" loading="lazy" />
@@ -95,7 +95,7 @@ In a follow-up post, I plan to go through how X-energy's major projects are prog
 
 ## Key takeaways
 
-- **Revenue:** $54.6M in Q2 2026, up 154% from about $22M a year earlier (and up from $43M in Q1 2026).
+- **Revenue:** $54.6M in Q2 2026, up 154% from about $22M a year earlier (and up from $43.4M in Q1 2026).
 - **Why:** $50.1M of services revenue from Xe-100 design work under the DOE demonstration program, plus $4.5M of grant income.
 - **Costs:** Operating expenses also rose about 156%, so X-energy is still losing money.
 - **ARDP:** The DOE will add up to $1B, lifting its cost share to up to $2.115B.
