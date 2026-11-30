@@ -152,7 +152,7 @@ Both are top-tier ETFs in their own lanes, so the right answer depends on what y
 - **Choose SCHD** if you want rock-bottom costs (0.06%), a portfolio of value stocks that have raised dividends for 10+ years, and steady cash flow that compounds over time.
 - **Choose DGRW** if you don't mind paying a bit more in fees to own high-quality big tech alongside dividend payers, and you want share price growth and dividend growth in one fund.
 
-If you want more income than either of these, I also wrote about [Realty Income (O)](/posts/realty-income-q3-2026-earnings/), a monthly dividend stock yielding around 5.5%.
+If you want more income than either of these, I also wrote about [Realty Income (O)](/posts/realty-income-q3-2026-earnings/), a monthly dividend stock yielding around 5.5%. And if you're also weighing a covered call fund, I ran a 5-year, $10,000 simulation of [SCHD vs JEPI vs Realty Income](/posts/schd-vs-jepi-vs-realty-income/).
 
 ## Key takeaways
 
