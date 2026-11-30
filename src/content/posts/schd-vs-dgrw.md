@@ -4,7 +4,7 @@ description: "SCHD vs DGRW compared: 10-year returns, top holdings, 2022 bear ma
 pubDate: 2026-11-30
 tickers: [SCHD, DGRW]
 company: "SCHD vs DGRW"
-cover: "/images/posts/schd-vs-dgrw/schd-vs-dgrw-comparison.webp"
+cover: "/images/posts/schd-vs-dgrw/schd-or-dgrw-which-to-buy.webp"
 tags: [dividend ETFs, dividend growth]
 strategy: [dividend]
 keyword: "SCHD vs DGRW"
@@ -17,8 +17,7 @@ faq:
     a: "SCHD. Its dividend yield was about 3.21% in October 2026, versus about 1.2% for DGRW (TipRanks)."
   - q: "What are the expense ratios of SCHD and DGRW?"
     a: "SCHD charges 0.06% a year and DGRW charges 0.28%, more than four times as much."
-# TODO: holdings — ask the user whether they own SCHD and/or DGRW, then set e.g.
-# holdings: "I own SCHD." / "I don't own SCHD or DGRW."
+holdings: "I own shares of both SCHD and DGRW."
 ---
 
 ## Quick answer
@@ -33,6 +32,10 @@ faq:
 </figure>
 
 ## SCHD is great. But is there something better?
+
+<figure>
+  <img src="/images/posts/schd-vs-dgrw/schd-or-dgrw-which-to-buy.webp" alt="SCHD or DGRW? Which one should you buy?" width="2400" height="1260" loading="lazy" />
+</figure>
 
 If you've looked into dividend investing at all, you've heard of SCHD. It's practically the textbook dividend ETF.
 
@@ -60,6 +63,11 @@ Over the last 10 years, **DGRW returned 13.96% a year and SCHD 12.37%**, so DGRW
 | Since inception | **13.09%** | 13.05% |
 
 *Total return at NAV as of June 30, 2026, from each fund's official data. SCHD launched in October 2011 and DGRW in May 2013, so "since inception" covers different periods.*
+
+<figure>
+  <img src="/images/posts/schd-vs-dgrw/schd-vs-dgrw-1-year-performance.webp" alt="SCHD vs DGRW 1-year price performance chart to early October 2026: SCHD (blue) up 24.62%, DGRW (green) up 12.99%" width="966" height="393" loading="lazy" />
+  <figcaption>1-year price change to early October 2026: SCHD (blue) +24.62%, DGRW (green) +12.99%. This is price only, not total return, so it differs from the June 30 fund data above. Source: TipRanks.</figcaption>
+</figure>
 
 Over the last year, SCHD was the clear winner at about 24%, versus about 15% for DGRW. But the longer the window (3, 5, 10 years), the more you see the effect of owning the top Nasdaq names. Over 10 years, DGRW is ahead, if only by a little.
 
@@ -107,7 +115,21 @@ SCHD, with its heavy value tilt, took the rate shock the best. But DGRW also hel
 
 ## SCHD vs DGRW dividend yield and expense ratio
 
-**Dividend yield.** SCHD yields about **3.21%**. That may not sound like much, but DGRW yields only about **1.2%**. If income is your main goal, DGRW falls short.
+**Dividend yield.** SCHD yields about **3.21%**. That may not sound like much...
+
+<figure>
+  <img src="/images/posts/schd-vs-dgrw/schd-dividend-yield-tipranks.webp" alt="SCHD dividend data on TipRanks: forward dividend yield 3.21%, $0.27 quarterly dividend, $1.05 paid over the trailing 12 months, last ex-dividend date September 23, 2026" width="966" height="300" loading="lazy" />
+  <figcaption>SCHD: 3.21% forward yield, paid quarterly. Source: TipRanks, October 2026.</figcaption>
+</figure>
+
+...but DGRW yields only about **1.2%**. If income is your main goal, DGRW falls short.
+
+<figure>
+  <img src="/images/posts/schd-vs-dgrw/dgrw-dividend-yield-tipranks.webp" alt="DGRW dividend data on TipRanks: forward dividend yield 1.2%, $0.17 monthly dividend, $1.19 paid over the trailing 12 months, last ex-dividend date September 25, 2026" width="966" height="324" loading="lazy" />
+  <figcaption>DGRW: 1.2% forward yield, paid monthly. Source: TipRanks, October 2026.</figcaption>
+</figure>
+
+One difference that's easy to miss: **SCHD pays quarterly, DGRW pays monthly.**
 
 **Fees.** For long-term investors, the expense ratio is impossible to ignore:
 
@@ -115,6 +137,7 @@ SCHD, with its heavy value tilt, took the rate shock the best. But DGRW also hel
 |---|---|---|
 | Expense ratio | **0.06%** | 0.28% |
 | Dividend yield (Oct 2026) | **3.21%** | 1.2% |
+| Dividend frequency | Quarterly | Monthly |
 | Number of holdings | 101 | 197 |
 | Index | Dow Jones U.S. Dividend 100 | WisdomTree U.S. Quality Dividend Growth |
 
