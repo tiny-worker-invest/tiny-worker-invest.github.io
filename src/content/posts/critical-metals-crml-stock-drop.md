@@ -88,7 +88,7 @@ The three reasons CRML keeps falling are really one reason: **cash.** The compan
 
 Rising interest rates make this worse. When rates go up, investors put less money into companies that are losing money, so the company has to sell new shares at even lower prices.
 
-It hasn't all been bad news, though. There has been real progress, like **approval of the Tanbreez mining plan** and the **first binding offtake (sales) contract**. I'll cover those more positive developments in my next post.
+It hasn't all been bad news, though. There has been real progress, like **approval of the Tanbreez mining plan** and the **first binding offtake (sales) contract**. I cover those more positive developments, and the dates to watch next, in [part 2: CRML stock forecast and key catalysts for 2027](/posts/crml-stock-forecast-catalysts-2027/).
 
 ## Correction: the "100% of output pre-sold" claim
 
@@ -108,6 +108,8 @@ I'm sorry for the error, and please keep this in mind.
 - **Reason 3:** The European Lithium merger grew the share count ~32%, from ~147M to ~194M.
 - **The real problem:** $264.5M of cash vs. a $400M–$1B mine. More funding, and likely more dilution, is coming.
 - **Correction:** Only ~15% of output is under a binding offtake contract, not 100%.
+
+**Next:** [CRML stock forecast: key catalysts and dates for 2027](/posts/crml-stock-forecast-catalysts-2027/) covers the progress so far and what could spark a rebound.
 
 If you also hold dividend stocks to balance out speculative bets like this one, you might like my look at [Realty Income's Q3 2026 earnings](/posts/realty-income-q3-2026-earnings/).
 
