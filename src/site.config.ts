@@ -6,7 +6,7 @@ export const SITE = {
   tagline: 'US stock analysis for people with day jobs.',
   author: 'The 9to5 Investor',
   language: 'en',
-  youtubeChannel: 'https://www.youtube.com/@tiny_woker_invest',
+  youtubeChannel: 'https://www.youtube.com/@Tiny_worker_invest',
   naverBlog: 'https://blog.naver.com/your-id',
   newsletterUrl: '',                     // e.g. a Substack / Beehiiv / ConvertKit signup link
   contactEmail: 'tinyworker.investment@gmail.com',                     // public contact email shown on /contact/ (leave empty to hide)
