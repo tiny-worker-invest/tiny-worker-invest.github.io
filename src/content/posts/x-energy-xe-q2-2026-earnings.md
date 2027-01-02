@@ -91,7 +91,7 @@ The company is spending heavily, yet it hasn't borrowed a dollar to do it. With 
 
 If you'd like the numbers from the Q1 2026 report around the IPO, I covered them in my YouTube video, which you'll find below this article.
 
-In a follow-up post, I plan to go through how X-energy's major projects are progressing.
+For how its first plant is progressing, see my follow-up: [X-energy's Long Mott plant and why 2027 is the year to watch](/posts/x-energy-long-mott-dow-2027/).
 
 ## Key takeaways
 
